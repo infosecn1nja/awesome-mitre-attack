@@ -112,6 +112,7 @@ ATT&CK™](https://www.sans.org/cyber-security-summit/archives/file/summit-archi
 
 ### Tools
 - [cti](https://github.com/mitre/cti) - Cyber Threat Intelligence Repository expressed in STIX 2.0
+- [CVE PoC Search](https://labs.jamessawyer.co.uk/cves/) - Search public GitHub proof-of-concept repositories by CVE identifier, with 30,000+ CVEs indexed and updated daily.
 - [TALR](https://github.com/SecurityRiskAdvisors/TALR) - A public repository for the collection and sharing of detection rules in STIX format. 
 
 ## Community
